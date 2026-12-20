@@ -1,5 +1,5 @@
 # make-images.py FONT_DIR [SHOT_DIR]: draws the README's pictures into docs/.
-#   docs/x3inferno-title.png, -cover.png   by the x3-brand skill's x3brand.py
+#   docs/x3inferno-title.png, -icon.png, -cover.png   by the x3-brand skill's x3brand.py
 #   docs/x3inferno-menu.png                the menu, laid out as menu.cpp's paint() draws it, in Segoe UI
 #   docs/x3inferno-example-*.png           from the user's own screenshots in SHOT_DIR (8.jpg ... 15.jpg,
 #                                          which are not kept in the repository), cropped and framed
@@ -17,6 +17,9 @@ brand = lambda *a: subprocess.run([sys.executable, BRAND, *a], check=True)
 BACK, ACCENT, TEXT, DIM = (8, 10, 14), (0, 140, 255), (235, 240, 248), (130, 142, 160)
 
 brand('title', 'x3Inferno', TAGLINE, out('title'))
+brand('icon', out('icon'),  # a flame over a line of ground
+      'blue:262,52 348,170 318,206 398,300 398,378 338,440 174,440 114,378 114,292 184,188 212,236',
+      'black:258,268 318,344 318,392 292,420 222,420 196,392 196,340', 'white:72,456 400,456 440,480 72,480')
 
 # --- the menu, at twice its size on a 1080-line screen ---
 S = 2
