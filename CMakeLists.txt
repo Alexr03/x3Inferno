@@ -1,7 +1,8 @@
 cmake_minimum_required(VERSION 3.24)
 project(x3inferno VERSION 0.1.0 LANGUAGES CXX)
 
-add_library(x3inferno SHARED x3inferno.cpp menu.cpp)
+add_library(x3inferno SHARED src/x3inferno.cpp src/menu.cpp)
+target_include_directories(x3inferno PRIVATE vendor)
 target_compile_features(x3inferno PRIVATE cxx_std_20)
 target_compile_options(x3inferno PRIVATE /W4 /permissive- /utf-8)
 target_compile_definitions(x3inferno PRIVATE _CRT_SECURE_NO_WARNINGS UNICODE _UNICODE X3INFERNO_VERSION="${PROJECT_VERSION}")

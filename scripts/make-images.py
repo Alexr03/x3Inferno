@@ -1,6 +1,6 @@
 # make-images.py FONT_DIR [SHOT_DIR]: draws the README's pictures into docs/.
 #   docs/x3inferno-title.png, -icon.png, -cover.png   by the x3-brand skill's x3brand.py
-#   docs/x3inferno-menu.png                the menu, laid out as menu.cpp's paint() draws it, in Segoe UI
+#   docs/x3inferno-menu.png                the menu, laid out as src/menu.cpp's paint() draws it, in Segoe UI
 #   docs/x3inferno-example-*.png           from the user's own screenshots in SHOT_DIR (8.jpg ... 15.jpg,
 #                                          which are not kept in the repository), cropped and framed
 # FONT_DIR is x3Vice's assets/fonts (only the menu needs none of it). Needs Pillow.

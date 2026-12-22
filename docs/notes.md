@@ -52,7 +52,7 @@ are loaded data).
   (array at `+0x188`); a key is 0x20 bytes: time, 1 / (time - the last key's time), four values at
   `+0x10`. A life five times longer, with every curve but colour and size squeezed into the first
   fifth and the last size key 2.5 times larger, gives a fire as fast as before and a cloud that hangs
-  and grows (seen in the game on 2026-12-20). `x3inferno.cpp` has the details.
+  and grows (seen in the game on 2026-12-20). `src/x3inferno.cpp` has the details.
 
 - An effect rule's draw distances are two floats at `+0xA4` (fades from) and `+0xA8` (not drawn
   past). The game's: low factory smoke 30 and 40 m, bonfire and chimney 150 and 200, fire plume and

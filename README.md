@@ -86,7 +86,7 @@ wreck that is already burning too.
 
 ## Settings file
 
-The menu saves to `x3inferno.ini`, beside the DLL ([the one in the repository](x3inferno.ini) has
+The menu saves to `x3inferno.ini`, beside the DLL ([the one in the repository](config/x3inferno.ini) has
 every setting with a note). You can edit it by hand too; a change takes effect within half a
 second.
 
